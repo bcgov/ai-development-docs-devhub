@@ -1,9 +1,11 @@
 ---
 title: Getting started
-description: How to get access to, set up and learn the AI tools available to developers in the B.C. government.
+description: How to access, set up and learn about the AI tools available to developers in the B.C. government.
 ---
 
 # Getting started
+
+Use this page to get started with AI-assisted development in the B.C. government. Learn which tools are available, what you need to review before using them, how to get access and where to find training and support.
 
 ## Tools available
 
@@ -17,6 +19,7 @@ Use the tools and services below to support AI-assisted development in the B.C. 
 - [Directory of MCP's](https://doesnt_exist_yet) Update when available 
 -->
 
+
 ## Mandatory reading
 
 Before you use AI tools for development or in an application, review the following resources. They explain security requirements, general guidance and considerations to help you determine whether AI is suitable for your use case.
@@ -24,60 +27,125 @@ Before you use AI tools for development or in an application, review the followi
 - [AI tooling security requirements](security/index.md)
 - [General guidelines for AI-assisted development](guidelines.md)
 
-<!-- ## Availability eligibility UPDATE WHEN AVAILABLE-->
+<!-- UPDATE WHEN AVAILABLE
+## Availability and eligibility
+This will be a new section that needs to be created here based on DEVXT-3252
+-->
 
 ## Access, licensing and setup
 
-After you review the mandatory reading and confirm your need for AI tools with your supervisor or product team lead, follow the steps below to get access and set up the tools you need.
+After you review the mandatory reading, complete the [mandatory pre-licence training](#mandatory-pre-licence-training) and confirm your need for AI tools with your supervisor or product team lead. Then follow the steps below to get access to and set up the tools you need.
 
 <!-- UPDATE WHEN AVAILABLE
 - Submit a ticket ___here___ to request access to GitHub Copilot
-- For information about accessing AI Services Hub, see ___this___ 
 -->
 !!! info "GitHub Copilot is currently available only to individuals in the pilot cohort" 
   A broader rollout is tentatively planned for later in 2027, pending approval. We will share further updates in the Developer Community on Microsoft Teams, on this page and in a future email from the DevX team.
 
 - Follow the setup instructions provided by each tool vendor (for example, the GitHub Copilot documentation)
 
-## Support available
-
-Contact the appropriate team if you have issues with access or setup:
-
-<!-- UPDATE WHEN AVAILABLE
-- For coding assistants and agent providers (such as GitHub Copilot), contact email_to_be_created@gov.bc.ca
-- For AI Services Hub, contact email_to_be_pasted_here@gov.bc.ca
--->
-
-- For general AI agents and skills questions, post a question in the [AI-agents-and-skills-community-of-practice](https://teams.microsoft.com/l/channel/19%3A0be40d53a2c843e29164a57164b44a96%40thread.tacv2/AI-agents-and-skills-community-of-practice?groupId=a80418da-c27b-406e-89ab-7695b61924d8&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc) in the Developer Community Teams
-- For other GitHub and GitHub service related questions, use the [GitHub-howto](https://teams.microsoft.com/l/channel/19%3Aae5f84cbecd3430793841f3944632767%40thread.tacv2/GitHub-howto?groupId=a80418da-c27b-406e-89ab-7695b61924d8&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc) channel
-
-## Training resources
-
-Use the resources below to learn the basics, explore advanced features and get the most value from the AI tools available to you.
-
-### GitHub Copilot
-
-- [Quickstart Guide](https://docslot/get-started/quickstart)
-- [GitHub Copilot docs](https://docs.github.com/en/copilot)
-- [GitHub Copilot for beginners playlist](https://www.youtube.com/watch?v=n0NlxUyA7FI&list=PL0lo9MOBetEFc6rN_y9-YKA3plCSUb1NP)
-- [GitHub YouTube: GitHub Copilot CLI for beginners playlist](https://www.youtube.com/watch?v=BDxRhhs36ns&list=PL0lo9MOBetEHvO-spzKBAITkkTqv4RvNl)
-
-<!-- UPDATE WHEN AVAILABLE
-### Training sessions and community events
-
-Add confirmed training sessions and community events. Include:
-- Intended audience
-- Topics covered
-- Dates and times
-- Delivery channel or location
-- Registration details, if needed
--->
-
 ### Usage and token budget
 
 - View your available token budget in your GitHub Copilot settings on GitHub.com
 - More detailed usage metrics, such as model usage by user, are expected to be available in the future
 
-<!-- UPDATE WHEN AVAILABLE: model selection guidance has not been written yet. The original link target did not exist.
-- For guidance on selecting the right model for your use case, see the [General guidelines for AI-assisted development](guidelines.md)
+<!-- UPDATE WHEN AVAILABLE:
+More information needed for this section. What is usage? What is token budget?
 -->
+
+## Support available
+
+Contact the appropriate team if you have issues with access or setup:
+
+- For questions about AI agents and skills, post a question in the [AI-agents-and-skills-community-of-practice](https://teams.microsoft.com/l/channel/19%3A0be40d53a2c843e29164a57164b44a96%40thread.tacv2/AI-agents-and-skills-community-of-practice?groupId=a80418da-c27b-406e-89ab-7695b61924d8&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc) channel in the Developer Community on Microsoft Teams.
+- For other GitHub and GitHub service-related questions, use the [GitHub-howto](https://teams.microsoft.com/l/channel/19%3Aae5f84cbecd3430793841f3944632767%40thread.tacv2/GitHub-howto?groupId=a80418da-c27b-406e-89ab-7695b61924d8&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc) channel, also available in the Developer Community on Microsoft Teams.
+
+<!-- UPDATE WHEN AVAILABLE
+- For coding assistants and agent providers (such as GitHub Copilot), contact email_to_be_created@gov.bc.ca
+- For questions regarding the AI Services Hub, contact email_to_be_pasted_here@gov.bc.ca
+- ### Microsoft support
+- ### Shared responsibilities (Introduce Direct people to the shared-responsibilities.md on the Developer Guide (different repo) as these are referring GitHub in general. 
+-->
+
+## Training resources
+
+Use the resources below to learn the basics, explore advanced features and get the most value from the AI tools available to you.
+
+### GitHub Copilot guides
+
+- [Quickstart Guide](https://docs.github.com/en/copilot/get-started/quickstart-for-using-github-copilot-in-your-ide) - Get started using GitHub Copilot with your IDE
+- [GitHub Copilot docs](https://docs.github.com/en/copilot) - Explore documentation for GitHub Copilot features, setup and use
+- [GitHub Copilot for beginners playlist](https://www.youtube.com/watch?v=n0NlxUyA7FI&list=PL0lo9MOBetEFc6rN_y9-YKA3plCSUb1NP) - Learn GitHub Copilot basics through a series of beginner videos
+- [GitHub YouTube: GitHub Copilot CLI for beginners playlist](https://www.youtube.com/watch?v=BDxRhhs36ns&list=PL0lo9MOBetEHvO-spzKBAITkkTqv4RvNl) - Learn how to use GitHub Copilot from the command line
+
+### GitHub Copilot training schedule
+
+Use this training schedule to build your GitHub Copilot skills. Complete the mandatory and recommended courses first, then choose optional courses based on your role and learning needs.
+
+#### Mandatory pre-licence training
+
+Complete these courses before receiving a GitHub Copilot licence.
+
+| Course | Length | Format | Purpose |
+| --- | --- | --- | --- |
+| [Responsible AI with GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/) | 15 min | Self-paced | Learn about responsible use and ethical and operational risks |
+| [Introduction to GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-to-github-copilot/) | 19 min | Self-paced | Learn about core capabilities, configuration, suggestions, chat and troubleshooting |
+
+#### Recommended scheduled training
+
+| Course | Course number | Length | Format | Purpose |
+| --- | --- | --- | --- | --- |
+| [GitHub Copilot](https://learn.microsoft.com/en-us/training/courses/gh-300t00) | GH-300 | 1 day | Instructor-led or self-paced | Learn about responsible AI, prompting, GitHub Copilot features and developer workflows |
+
+#### Recommended independent training
+
+##### Intermediate development
+
+| Course | Length | Format | Purpose |
+| --- | --- | --- | --- |
+| [Develop code features using GitHub Copilot tools](https://learn.microsoft.com/en-us/training/modules/develop-code-features-using-github-copilot-tools/) | 1 hr 14 min | Self-paced | Create new code using GitHub Copilot completion suggestions in Visual Studio Code |
+
+#### Intermediate quality and testing
+
+| Course | Length | Format | Purpose |
+| --- | --- | --- | --- |
+| [Develop unit tests using GitHub Copilot tools](https://learn.microsoft.com/en-us/training/modules/develop-unit-tests-using-github-copilot-tools/) | 1 hr 8 min | Self-paced | Create and run unit-test projects using GitHub Copilot and GitHub Copilot Chat |
+
+#### Advanced customization
+
+| Course | Length | Format | Purpose |
+| --- | --- | --- | --- |
+| [Configure GitHub Copilot instructions and create custom agents](https://learn.microsoft.com/en-us/training/modules/configure-customize-github-copilot-visual-studio-code/) | 1 hr 41 min | Self-paced | Use instruction files, prompt files, custom agents and agent hand-offs |
+
+### Optional independent training
+
+#### Foundational
+
+| Course | Length | Format | Purpose |
+| --- | --- | --- | --- |
+| [Introduction to prompt engineering with GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-prompt-engineering-with-github-copilot/) | 30 min | Self-paced | Learn about prompt construction, context, best practices and advanced prompting techniques |
+
+#### Intermediate practical developer skills
+
+| Course | Length | Format | Purpose |
+| --- | --- | --- | --- |
+| [Get started with GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/get-started-github-copilot/) | 1 hr 49 min | Self-paced | Get a hands-on introduction to GitHub Copilot products, GitHub Copilot Chat and Visual Studio Code |
+
+#### Intermediate quality and security
+
+| Course | Length | Format | Purpose |
+| --- | --- | --- | --- |
+| [Implement code improvements using GitHub Copilot tools](https://learn.microsoft.com/en-us/training/modules/implement-code-improvements-using-github-copilot-tools/) | 1 hr 20 min | Self-paced | Improve code quality, reliability, performance and security |
+
+#### Advanced agentic development
+
+| Course | Length | Format | Purpose |
+| --- | --- | --- | --- |
+| [Building applications with GitHub Copilot agent mode](https://learn.microsoft.com/en-us/training/modules/github-copilot-agent-mode/) | 50 min | Self-paced | Use agent mode for project-wide analysis and multi-step coding tasks |
+
+#### Advanced multi-environment use
+
+| Course | Length | Format | Purpose |
+| --- | --- | --- | --- |
+| [GitHub Copilot Across Environments](https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/) | 53 min | Self-paced | Use GitHub Copilot across an IDE, GitHub Copilot Chat, GitHub.com, the command line and the GitHub Copilot app |
+
