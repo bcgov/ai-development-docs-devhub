@@ -3,7 +3,7 @@ title: AI tooling for development
 description: Quick links, guidelines, and security requirements related to AI-assisted development.
 ---
 
-# AI tooling for development
+# Welcome to the AI tooling for development guide
 
 Looking to bring AI tools into your development workflow? Explore the tools available to B.C. government developers, learn how to get access and set them up. You can also find practical guidance to help you get the most out of AI-assisted development while working safely and responsibly.
 <!-- UPDATE WHEN AVAILABLE 
@@ -13,7 +13,7 @@ You can also find guidance, B.C. government resources like Agent Skills and prac
 
 These guides will help you find the right tools, integrate them into your development workflow and understand the requirements for using them safely.
 
-- [Getting started and support](getting-started.md): Find available AI tools, check for access requirements, eligibility, set up tools and find training and support
+- [Get started and support](get-started.md): Find available AI tools, check for access requirements, eligibility, set up tools and find training and support
 - [General guidelines for AI-assisted development](guidelines.md): Learn recommended workflows and human-in-the-loop expectations for working with AI tools
 - [AI tooling security requirements](security/index.md): Review mandatory security requirements, including what information you can use and how to contain agents
 

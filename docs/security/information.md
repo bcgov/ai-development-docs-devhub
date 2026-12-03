@@ -5,7 +5,7 @@ description: What information you can put into AI coding tools, and how to keep 
 
 # AI Tooling: Information and Classification
 
-Learn what information you may provide to an AI coding tool and how to stay within the approved Protected A classification. For a shorter overview, start with [AI tooling security requirements](index.md).
+Learn what information you may provide to an AI coding tool and how to stay within the approved Protected A classification. For a shorter overview, start with the [AI tooling security requirements](index.md) guide.
 
 ## The rule in one line
 

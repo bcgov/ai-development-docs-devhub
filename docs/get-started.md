@@ -1,9 +1,9 @@
 ---
-title: Getting started
+title: Get started
 description: How to access, set up and learn about the AI tools available to developers in the B.C. government.
 ---
 
-# Getting started
+# Get started
 
 Use this page to get started with AI-assisted development in the B.C. government. Learn which tools are available, what you need to review before using them, how to get access and where to find training and support.
 

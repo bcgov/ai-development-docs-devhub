@@ -5,7 +5,7 @@ description: The risks of instructions, prompts, skills, hooks, plugins, and MCP
 
 # AI Tooling: Extensions, Skills, Hooks, and MCP Servers
 
-Learn about the risks of instructions, prompts, skills, hooks, tools, custom agents and MCP servers and how to adopt them safely through review, version pinning and APM. Treat each component like a dependency. For a shorter overview, start with [AI tooling security requirements](index.md).
+Learn about the risks of instructions, prompts, skills, hooks, tools, custom agents and MCP servers and how to adopt them safely through review, version pinning and APM. Treat each component like a dependency. For a shorter overview, start with [AI tooling security requirements](security/index.md) guide.
 
 You can extend AI development tools with repository instructions, prompt files, custom agents, skills, hooks, plugins, browser tools and MCP servers. Each has different risks:
 

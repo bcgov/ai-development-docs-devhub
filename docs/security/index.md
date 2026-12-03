@@ -46,7 +46,7 @@ A wizard or standard repository setup is not yet available. Until one is, use th
 - APM-managed guardrail hooks
 - GitHub security automation, including Dependabot, CodeQL, dependency review, secret-scanning push protection and a `CODEOWNERS` + branch-protection ruleset
 
-Review: [Getting started](../getting-started.md) for access, licensing and training information.
+Review: [Get started](../get-started.md) guide for access, licensing, support resources and training information.
 
 ## Give agents the context they need
 
@@ -199,7 +199,7 @@ OWASP
 - [Permission defaults](permissions.md)
 - [Extensions, skills, hooks, and MCP servers](extensions.md)
 - [Reviewing AI-assisted work](reviewing.md)
-- [Getting started](../getting-started.md)
+- [Get started and support](../get-started.md)
 - [AI Security Quickstart (bcgov-c, internal)](https://github.com/bcgov-c/AI-security-quickstart)
 
 ### B.C. government

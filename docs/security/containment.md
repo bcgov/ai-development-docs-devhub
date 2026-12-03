@@ -5,7 +5,7 @@ description: Two complementary ways to limit an agent's blast radius (least-priv
 
 # AI tooling: Contain the agent
 
-Learn how to limit an agent's potential impact, also known as its blasts radius, through two layers: least-privilege identities and workstation sandboxing. Least-privilege identities control what an agent may do in real systems. Workstation sandboxing controls what its process may access. Read this page before giving an agent access to a cluster, database or cloud environment. For a summary, see [AI tooling security requirements](index.md).
+Learn how to limit an agent's potential impact, also known as its blasts radius, through two layers: least-privilege identities and workstation sandboxing. Least-privilege identities control what an agent may do in real systems. Workstation sandboxing controls what its process may access. Read this page before giving an agent access to a cluster, database or cloud environment. For a summary, review the [AI tooling security requirements](index.md) guide.
 
 Two controls can reduce the chance that a coding agent turns a mistake or prompt injection into an incident. The controls complement each other, so use both:
 

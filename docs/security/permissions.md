@@ -5,7 +5,7 @@ description: Why Autopilot and bypass modes are disabled, and how to set permiss
 
 # AI tooling: Permission defaults
 
-Learn how to reduce unnecessary approval prompts while keeping approval requirements for higher-risk actions. This page also explains why Bypass Approvals and Autopilot are disabled. For a shorter overview, start with [AI tooling security requirements](index.md).
+Learn how to reduce unnecessary approval prompts while keeping approval requirements for higher-risk actions. This page also explains why Bypass Approvals and Autopilot are disabled. For a shorter overview, start with the [AI tooling security requirements](index.md) guide.
 
 
 ## Why Autopilot and Bypass Approvals are turned off

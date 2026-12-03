@@ -5,7 +5,7 @@ description: How to review AI-assisted dependencies, stale docs and versions, te
 
 # AI tooling: Reviewing AI-assisted work
 
-Learn how to automate important checks when an agent generates code, including dependency and licence checks, documentation updates, testing, security requirements and human review for sensitive changes. For a shorter overview, start with [AI tooling security requirements](index.md).
+Learn how to automate important checks when an agent generates code, including dependency and licence checks, documentation updates, testing, security requirements and human review for sensitive changes. For a shorter overview, start with the [AI tooling security requirements](index.md) guide.
 
 When an agent generates code, automated checks can help developers identify problems without relying only on manual review.
 

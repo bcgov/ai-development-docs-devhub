@@ -4,8 +4,8 @@ docs_dir: "docs"
 repo_url: "https://github.com/bcgov/ai-development-docs-devhub"
 edit_uri: edit/main/docs
 nav:
-    - Introduction: index.md
-    - Getting started and support: getting-started.md
+    - Welcome: welcome.md
+    - Get started and support: get-started.md
     - General guidelines: guidelines.md
     - Security:
         - Overview: security/index.md
