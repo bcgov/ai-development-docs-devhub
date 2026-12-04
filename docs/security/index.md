@@ -13,7 +13,7 @@ This page is the main source of guidance for using AI coding tools safely in B.C
 !!! note "Understand what is mandatory"
     This guidance includes hard controls, policy requirements and recommended practices and the text identifies each type. B.C. government-managed environments enforce hard controls. For example, Bypass Approvals and Autopilot are disabled (see [Permission defaults](permissions.md)). 
     
-    You must follow policy requirements even when no technical control enforces them. For example, you may only use AI tools with information classified as Protected A or lower. Recommended practices are strong defaults that you can apply to your repositories, credentials and workstation. If you are unsure, choose the stricter option.
+    You must follow policy requirements even when no technical control enforces them. For example, you may only use AI tools with information classified as Protected B or lower. Recommended practices are strong defaults that you can apply to your repositories, credentials and workstation. If you are unsure, choose the stricter option.
 
 ## What is approved today
 
@@ -68,7 +68,7 @@ See: [Reviewing AI-assisted work](reviewing.md).
 
 ## Keep information in the approved tool and classification
 
-Use GitHub Copilot only with information classified as Protected A or lower. This includes most internal source code that developers already use with GitHub Copilot. Provide only the information needed for the task. Use synthetic or de-identified data instead of real records. Never give an agent credentials or access that the task does not require.
+Use GitHub Copilot only with information classified as Protected B or lower. This includes most internal source code that developers already use with GitHub Copilot. Provide only the information needed for the task. Use synthetic or de-identified data instead of real records. Never give an agent credentials or access that the task does not require.
 
 Review: [Information and classification](information.md).
 
@@ -77,7 +77,7 @@ Review: [Information and classification](information.md).
 Use both of these controls to contain mistakes and prompt injection payloads:
 
 - **Least privilege** limits what the agent is authorized to do against real systems. It runs commands using the identity active in your terminal. If your terminal contains an `oc login` token or active production session, the agent may be able to do everything you can, including taking actions that cannot be reversed. Do not give the agent credentials when it does not need them. Have it propose changes and use reviewed CI/CD processes for deployments. If the task requires access, use a mediated tool, an approved MCP server or a narrowly scoped non-production identity keychains to act as you
-- **Sandboxing** limits what the agent's process can access on your workstation. Without sandboxing, an agent may be able to read anything your account can access, including information classified above Protected A. It may also use credential stores such as`~/.ssh`, `~/.kube`, `~/.azure` and keychains to act as you. Enable IDE and CLI sandboxing and keep credential stores outside the agent's reach
+- **Sandboxing** limits what the agent's process can access on your workstation. Without sandboxing, an agent may be able to read anything your account can access, including information classified above Protected B. It may also use credential stores such as`~/.ssh`, `~/.kube`, `~/.azure` and keychains to act as you. Enable IDE and CLI sandboxing and keep credential stores outside the agent's reach
 
 Review: [Contain the agent](containment.md).
 
