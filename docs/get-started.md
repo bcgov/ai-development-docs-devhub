@@ -46,12 +46,15 @@ After you review the mandatory reading, complete the [mandatory pre-licence trai
 
 ### Usage and token budget
 
-- View your available token budget in your GitHub Copilot settings on GitHub.com
-- More detailed usage metrics, such as model usage by user, are expected to be available in the future
+Your allotted use of AI coding assistants like Github Copilot is measured in tokens and referred to as usage.  You are assigned a token budget will be visible in the Github Copilot Settings option upon clicking your profile icon on Github.com.  Things to note:
 
-<!-- UPDATE WHEN AVAILABLE:
-More information needed for this section. What is usage? What is token budget?
--->
+- You can also view how much of your budget is remaining.
+- You can request additional tokens should you run out prior to the end of the month, by entering a ticket here (you will be required to submit justification)]
+- View your available token budget in your GitHub Copilot settings on GitHub.com
+- More detailed usage metrics, such as model usage by user, are expected to be available in the future.
+
+It's recommended to not select the 'Auto' option for a model, and instead use your own informed discretion on what model to select for the task.  The list of models changes regularly and good options are regularly discussed amoung users.  A great place to ask about current options is [AI-agents-and-skills-community-of-practice](https://teams.microsoft.com/l/channel/19%3A0be40d53a2c843e29164a57164b44a96%40thread.tacv2/AI-agents-and-skills-community-of-practice?groupId=a80418da-c27b-406e-89ab-7695b61924d8&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc)
+
 
 ## Support available
 
