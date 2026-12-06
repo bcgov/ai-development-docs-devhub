@@ -24,11 +24,10 @@ AI tools are assistants, not software engineers. In B.C. government development,
 See [AI Tooling: Reviewing AI-Assisted Work](security/reviewing.md) for requirements related to reviewing and testing AI-generated output.
 
 !!! info "AI-Assisted Application Remediation: Approval and Usage Requirements"
-   The use of AI tools for application remediation must align with established organizational priorities, technology direction, and approved funding. Teams must obtain approval from both CSBC Technology Direction Division and their respective Divisional leadership before proceeding with AI-assisted remediation activities. Approval must consider the proposed technical approach, appropriate usage of Ai tools for remediation, business justification, available funding, and alignment with broader modernization objectives. The availability of an approved AI tool does not constitute authorization to undertake remediation activities.
+    The use of AI tools for application remediation must align with established organizational priorities, technology direction, and approved funding. Teams must obtain approval from both CSBC Technology Direction Division and their respective Divisional leadership before proceeding with AI-assisted remediation activities. 
     
-    Before deployment, teams must confirm that tests produce consistent results under the same conditions and that test assertions check the expected behaviour. Everyone involved, including the client business area, must understand the risks of deploying code without human review.
+    Approval must consider the proposed technical approach, appropriate usage of Ai tools for remediation, business justification, available funding, and alignment with broader modernization objectives. The availability of an approved AI tool does not constitute authorization to undertake remediation activities.
     
-    This approach is not recommended for new applications and carries additional risks.
 
 ---
 

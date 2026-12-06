@@ -11,8 +11,7 @@ Use this page to get started with AI-assisted development in the B.C. government
 
 Use the tools and services below to support AI-assisted development in the B.C. government.
 
-- AI coding assistants + agent capabilities:
-  - [GitHub Copilot](https://docs.github.com/en/copilot/get-started/what-is-github-copilot)
+- AI coding assistants + agent capabilities: [GitHub Copilot](https://docs.github.com/en/copilot/get-started/what-is-github-copilot)
 - [AI Services Hub](https://bcgov.github.io/ai-hub-tracking/)
 
 <!-- UPDATE WHEN AVAILABLE
@@ -53,7 +52,7 @@ Your allotted use of AI coding assistants like Github Copilot is measured in tok
 - View your available token budget in your GitHub Copilot settings on GitHub.com
 - More detailed usage metrics, such as model usage by user, are expected to be available in the future.
 
-It's recommended to not select the 'Auto' option for a model, and instead use your own informed discretion on what model to select for the task.  The list of models changes regularly and good options are regularly discussed amoung users.  A great place to ask about current options is [AI-agents-and-skills-community-of-practice](https://teams.microsoft.com/l/channel/19%3A0be40d53a2c843e29164a57164b44a96%40thread.tacv2/AI-agents-and-skills-community-of-practice?groupId=a80418da-c27b-406e-89ab-7695b61924d8&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc)
+It's recommended to not select the 'Auto' option for a model, and instead use your own informed discretion on what model to select for the task.  The list of models changes regularly and good options are regularly discussed among users.  A great place to ask about current options is [AI-agents-and-skills-community-of-practice](https://teams.microsoft.com/l/channel/19%3A0be40d53a2c843e29164a57164b44a96%40thread.tacv2/AI-agents-and-skills-community-of-practice?groupId=a80418da-c27b-406e-89ab-7695b61924d8&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc)
 
 
 ## Support available
@@ -64,8 +63,6 @@ Contact the appropriate team if you have issues with access or setup:
 - For other GitHub and GitHub service-related questions, use the [GitHub-howto](https://teams.microsoft.com/l/channel/19%3Aae5f84cbecd3430793841f3944632767%40thread.tacv2/GitHub-howto?groupId=a80418da-c27b-406e-89ab-7695b61924d8&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc) channel, also available in the Developer Community on Microsoft Teams.
 
 <!-- UPDATE WHEN AVAILABLE
-- For coding assistants and agent providers (such as GitHub Copilot), contact email_to_be_created@gov.bc.ca
-- For questions regarding the AI Services Hub, contact email_to_be_pasted_here@gov.bc.ca
 - ### Microsoft support
 - ### Shared responsibilities (Introduce Direct people to the shared-responsibilities.md on the Developer Guide (different repo) as these are referring GitHub in general. 
 -->
@@ -96,9 +93,15 @@ Complete these courses before receiving a GitHub Copilot licence.
 
 #### Recommended scheduled training
 
+<!-- UPDATE WHEN IN PERSON INSTRUCTOR ON LEARNING HUB IS NO LONGER AVAILABLE, FOR NOW KEEP THE ONE BELOW
 | Course | Course number | Length | Format | Purpose |
 | --- | --- | --- | --- | --- |
 | [GitHub Copilot](https://learn.microsoft.com/en-us/training/courses/gh-300t00) | GH-300 | 1 day | Instructor-led or self-paced | Learn about responsible AI, prompting, GitHub Copilot features and developer workflows |
+-->
+
+| Course | Course number | Length | Format | Purpose |
+| --- | --- | --- | --- | --- |
+| GitHub Copilot - Learning Hub - **Coming soon!** | GH-300 | 1 day | Instructor-led or self-paced | Learn about responsible AI, prompting, GitHub Copilot features and developer workflows |
 
 #### Recommended independent training
 
