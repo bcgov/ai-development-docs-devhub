@@ -18,31 +18,34 @@ Use the tools and services below to support AI-assisted development in the B.C. 
 - [Directory of MCP's](https://doesnt_exist_yet) Update when available 
 -->
 
-
-## Mandatory reading
-
-Before you use AI tools for development or in an application, review the following resources. They explain security requirements, general guidance and considerations to help you determine whether AI is suitable for your use case.
-
-- [AI tooling security requirements](security/index.md)
-- [General guidelines for AI-assisted development](guidelines.md)
-
-<!-- UPDATE WHEN AVAILABLE
-## Availability and eligibility
-This will be a new section that needs to be created here based on DEVXT-3252
--->
-
 ## Access, licensing and setup
 
-After you review the mandatory reading, complete the [mandatory pre-licence training](#mandatory-pre-licence-training) and confirm your need for AI tools with your supervisor or product team lead. Then follow the steps below to get access to and set up the tools you need.
+GitHub Copilot is available to staff and contractors who meet the eligibility requirements. Not everyone who writes code or uses GitHub (bcgov/bcgov-c) qualifies for a GitHub Copilot licence.
+
+### Eligibility requirements
+
+To qualify for a GitHub Copilot licence, staff and contractors must:
+
+- **Get approval** from their supervisor or contract manager
+- **Work in a technical role** that requires coding assistance, such as developer, data scientist, engineer, DevOps specialist, cybersecurity specialist or architect
+- **Need features** that Microsoft 365 Copilot Chat or Premium licences do not provide
+- **Complete the [mandatory reading](#mandatory-reading):**
+  - AI tooling security requirements
+  - General guidelines for AI-assisted development
+- **Complete the following [mandatory training](#mandatory-pre-licence-training):**
+  - Introduction to GitHub Copilot
+  - Responsible AI with GitHub Copilot
+- **Follow relevant guidelines and policies**, including:
+  - [BC developer guide – DevHub](https://developer.gov.bc.ca/docs/default/component/bc-developer-guide)
+- **Manage AI credit spending** by working with their supervisor or product owner to ensure spending aligns with organizational priorities and stays within approved budgets
 
 <!-- UPDATE WHEN AVAILABLE
-- Submit a ticket ___here___ to request access to GitHub Copilot
+## Request your GitHub Copilot licence 
+
+After you have met the eligibility requirements:
+
+- [Submit a request ticket to request access to GitHub Copilot]
 -->
-!!! info "GitHub Copilot is currently available only to individuals in the pilot cohort" 
-  A broader rollout is tentatively planned for later in 2027, pending approval. We will share further updates in the Developer Community on Microsoft Teams, on this page and in a future email from the DevX team.
-
-- Follow the setup instructions provided by each tool vendor (for example, the GitHub Copilot documentation)
-
 ### Usage and token budget
 
 Your allotted use of AI coding assistants like Github Copilot is measured in tokens and referred to as usage.  You are assigned a token budget will be visible in the Github Copilot Settings option upon clicking your profile icon on Github.com.  Things to note:
@@ -66,6 +69,23 @@ Contact the appropriate team if you have issues with access or setup:
 - ### Microsoft support
 - ### Shared responsibilities (Introduce Direct people to the shared-responsibilities.md on the Developer Guide (different repo) as these are referring GitHub in general. 
 -->
+## Mandatory reading and pre-license training 
+
+### Mandatory reading
+
+Before you use AI tools for development or in an application, review the following resources. They explain security requirements, general guidance and considerations to help you determine whether AI is suitable for your use case.
+
+- [AI tooling security requirements](security/index.md)
+- [General guidelines for AI-assisted development](guidelines.md)
+
+#### Mandatory pre-licence training
+
+Complete these courses before receiving a GitHub Copilot licence.
+
+| Course | Length | Format | Purpose |
+| --- | --- | --- | --- |
+| [Responsible AI with GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/) | 15 min | Self-paced | Learn about responsible use and ethical and operational risks |
+| [Introduction to GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-to-github-copilot/) | 19 min | Self-paced | Learn about core capabilities, configuration, suggestions, chat and troubleshooting |
 
 ## Training resources
 
@@ -80,16 +100,7 @@ Use the resources below to learn the basics, explore advanced features and get t
 
 ### GitHub Copilot training schedule
 
-Use this training schedule to build your GitHub Copilot skills. Complete the mandatory and recommended courses first, then choose optional courses based on your role and learning needs.
-
-#### Mandatory pre-licence training
-
-Complete these courses before receiving a GitHub Copilot licence.
-
-| Course | Length | Format | Purpose |
-| --- | --- | --- | --- |
-| [Responsible AI with GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/) | 15 min | Self-paced | Learn about responsible use and ethical and operational risks |
-| [Introduction to GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-to-github-copilot/) | 19 min | Self-paced | Learn about core capabilities, configuration, suggestions, chat and troubleshooting |
+Use this training schedule to build your GitHub Copilot skills. Complete the [mandatory](#mandatory-pre-licence-training) and recommended courses first, then choose optional courses based on your role and learning needs.
 
 #### Recommended scheduled training
 
